@@ -1,0 +1,1 @@
+<footer>Thanks</footer>
