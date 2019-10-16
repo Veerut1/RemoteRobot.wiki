@@ -16,5 +16,5 @@
 <code>robot.getRobotImpl().createScreenCapture(capture,"D://My Projects");</code>
 <h3>Invoking external events</h3>
 <code>robot.getRobotImpl().exec("notepad");</code>
-<p>Robot functionalities can be handled in selenium project for remote machines.</p>
+<h3>Robot functionalities can be handled in selenium project for remote machines.</h3>
 
