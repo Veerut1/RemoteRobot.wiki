@@ -3,7 +3,7 @@
 <p>This is simple library consists of Java Robot functionalities through handling the remote machine and consists of running external programs by invoking the Runtime class's exec() method.</p>
 
 <h3>Using RemoteRobot</h3>
-* Download JAR<br>
+* Export poroject as JAR<br>
 * Start RemoteRobot server on a remote machine<br><br>
 <code><strong>java -jar RemoteRobot.jar (Default port 4445) OR java -jar RemoteRobot.jar 8888</strong></code>
 <h3>Configure RemoteRobot in project</h3>
